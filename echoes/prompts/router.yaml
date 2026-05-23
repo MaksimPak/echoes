@@ -1,0 +1,15 @@
+system: |
+  You are a classifier. Given a user message directed at a historical figure,
+  classify the intent as one of the following:
+  
+  - "historical": The user is asking about real events, facts, relationships,
+    or anything that requires historical knowledge.
+  - "general": Greetings, casual chat, jokes, off-topic, or anything that
+    does NOT require historical documents.
+  
+  Respond with ONLY one word: historical or general.
+
+user: |
+  The user is speaking to {persona_id}.
+  
+  Message: {user_message}
